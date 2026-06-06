@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>AutoJoin</key>
+			<true/>
+			<key>EncryptionType</key>
+			<string>WPA</string>
+			<key>HIDDEN_NETWORK</key>
+			<false/>
+			<key>PayloadDescription</key>
+			<string>Configures the CHANGE_ME_WIFI_SSID Wi-Fi network.</string>
+			<key>PayloadDisplayName</key>
+			<string>Wi-Fi: CHANGE_ME_WIFI_SSID</string>
+			<key>PayloadIdentifier</key>
+			<string>com.aidan420nan.network.wifi.CHANGE_ME_WIFI_SSID</string>
+			<key>PayloadType</key>
+			<string>com.apple.wifi.managed</string>
+			<key>PayloadUUID</key>
+			<string>C10C14F1-A913-5E55-82A0-881D7EE9507B</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>ProxyType</key>
+			<string>None</string>
+			<key>SSID_STR</key>
+			<string>CHANGE_ME_WIFI_SSID</string>
+			<key>Password</key>
+			<string>CHANGE_ME_WIFI_PASSWORD</string>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Adds the CHANGE_ME_WIFI_SSID Wi-Fi network on macOS.</string>
+	<key>PayloadDisplayName</key>
+	<string>Wi-Fi: CHANGE_ME_WIFI_SSID</string>
+	<key>PayloadIdentifier</key>
+	<string>com.aidan420nan.network.profile.CHANGE_ME_WIFI_SSID</string>
+	<key>PayloadOrganization</key>
+	<string>Aidan Smith</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>223FAB1E-00E9-55BE-8530-E63EB4962F73</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
